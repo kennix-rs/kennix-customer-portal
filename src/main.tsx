@@ -5,5 +5,6 @@ import App from './App'
 import { AccountProvider } from './contexts/AccountContext'
 import { ToastProvider } from './contexts/ToastContext'
 import './index.css'
+import './theme.css'
 
 createRoot(document.getElementById('root')!).render(<StrictMode><BrowserRouter><ToastProvider><AccountProvider><App/></AccountProvider></ToastProvider></BrowserRouter></StrictMode>)
