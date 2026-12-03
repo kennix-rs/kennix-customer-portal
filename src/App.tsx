@@ -34,8 +34,9 @@ function Layout({ children }: { children: ReactNode }) {
   const notices = project?.notifications ?? []
   const link = ({ isActive }: { isActive: boolean }) => (isActive ? 'active' : '')
   const out = () => { signOut(); navigate('/login') }
-  return <div className="min-h-screen bg-white">
+  return <div className="min-h-screen">
     <header className="account-header">
+      <span className="brand-mark"><img src="/kennix-mark.png" alt=""/></span>
       <div><h1>KENNIX</h1><p>Connecting People, Creating Places Together.</p></div>
       <div className="ml-auto flex items-center gap-1">
         <DropdownMenu.Root>
