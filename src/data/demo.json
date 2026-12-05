@@ -99,7 +99,10 @@
        "percent": 20,
        "expectedCompletion": "2027-01-02",
        "photos": [
-        "foundation-week-1.jpg"
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Foundation: work under way as per the baseline schedule.",
@@ -359,68 +362,110 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000452.pdf",
-        "BOQ-000452.xlsx"
+        {
+         "name": "FQ-000452.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000452.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000452-signed.pdf"
+        {
+         "name": "TPA-000452-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000452/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000452/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "foundation-test-report.pdf"
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -457,14 +502,14 @@
          "Customer confirmation"
         ],
         "team": "Project Management",
-        "raisedAt": "2026-11-16T01:28:42.472Z",
-        "nextUpdate": "2026-11-17T06:28:42.472Z",
+        "raisedAt": "2026-11-16T01:29:44.382Z",
+        "nextUpdate": "2026-11-17T06:29:44.382Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-16T01:28:42.472Z",
+          "at": "2026-11-16T01:29:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -479,7 +524,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1045: We have received your request. Our team is reviewing it and will keep you updated.",
-       "at": "2026-11-16T01:28:42.472Z"
+       "at": "2026-11-16T01:29:44.382Z"
       },
       {
        "kind": "progress",
@@ -606,8 +651,14 @@
        "percent": 100,
        "expectedCompletion": "2025-03-09",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -621,8 +672,14 @@
        "percent": 100,
        "expectedCompletion": "2025-05-23",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -636,7 +693,10 @@
        "percent": 100,
        "expectedCompletion": "2025-06-29",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -650,7 +710,10 @@
        "percent": 100,
        "expectedCompletion": "2025-07-31",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -664,8 +727,14 @@
        "percent": 100,
        "expectedCompletion": "2025-09-13",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -679,8 +748,14 @@
        "percent": 100,
        "expectedCompletion": "2025-10-11",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -694,7 +769,10 @@
        "percent": 100,
        "expectedCompletion": "2025-11-17",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -768,9 +846,17 @@
         "status": "Verified",
         "summary": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "finishing-completed.jpg"
+         {
+          "name": "finishing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "finishing-test-report.pdf"
+        "report": [
+         {
+          "name": "finishing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Flooring",
@@ -778,9 +864,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -788,9 +877,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -798,9 +890,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -808,9 +908,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -818,9 +926,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -828,9 +939,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -838,9 +957,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -848,9 +975,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -1045,82 +1180,148 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000527.pdf",
-        "BOQ-000527.xlsx"
+        {
+         "name": "FQ-000527.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000527.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000527-signed.pdf"
+        {
+         "name": "TPA-000527-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000527/2024",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000527/2024",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf",
-        "Final-structural-inspection-000527.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "Final-structural-inspection-000527.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Handover & Warranty Documents",
        "status": "Available",
        "files": [
-        "Handover-certificate-000527-signed.pdf",
-        "Warranty-register-000527.pdf"
+        {
+         "name": "Handover-certificate-000527-signed.pdf",
+         "id": ""
+        },
+        {
+         "name": "Warranty-register-000527.pdf",
+         "id": ""
+        }
        ]
       }
      ],
@@ -1159,19 +1360,19 @@
          "Customer confirmation"
         ],
         "team": "Warranty Support",
-        "raisedAt": "2026-11-15T22:28:42.472Z",
-        "nextUpdate": "2026-11-18T22:28:42.472Z",
+        "raisedAt": "2026-11-15T22:29:44.382Z",
+        "nextUpdate": "2026-11-18T22:29:44.382Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-15T22:28:42.472Z",
+          "at": "2026-11-15T22:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Warranty Support team.",
-          "at": "2026-11-15T23:13:42.472Z",
+          "at": "2026-11-15T23:14:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -1186,7 +1387,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1048: Your concern has been assigned to our Warranty Support team.",
-       "at": "2026-11-15T23:13:42.472Z"
+       "at": "2026-11-15T23:14:44.382Z"
       },
       {
        "kind": "progress",
@@ -1541,14 +1742,20 @@
         "name": "Architectural Plan",
         "status": "Approved",
         "files": [
-         "Design-A-rev2.pdf"
+         {
+          "name": "Design-A-rev2.pdf",
+          "id": ""
+         }
         ]
        },
        {
         "name": "3D Elevation",
         "status": "Approved",
         "files": [
-         "Design-A-elevation.jpg"
+         {
+          "name": "Design-A-elevation.jpg",
+          "id": ""
+         }
         ]
        },
        {
@@ -1583,14 +1790,20 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -1617,7 +1830,10 @@
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -1659,7 +1875,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Structural & MEP design.",
-       "at": "2026-10-26T03:41:19.932Z"
+       "at": "2026-10-26T02:43:38.403Z"
       }
      ]
     }
@@ -2009,14 +2225,20 @@
         "name": "Architectural Plan",
         "status": "Approved",
         "files": [
-         "Design-A-rev2.pdf"
+         {
+          "name": "Design-A-rev2.pdf",
+          "id": ""
+         }
         ]
        },
        {
         "name": "3D Elevation",
         "status": "Approved",
         "files": [
-         "Design-A-elevation.jpg"
+         {
+          "name": "Design-A-elevation.jpg",
+          "id": ""
+         }
         ]
        },
        {
@@ -2051,14 +2273,20 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -2085,7 +2313,10 @@
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -2127,7 +2358,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Structural & MEP design.",
-       "at": "2026-10-26T23:41:19.932Z"
+       "at": "2026-10-26T22:43:38.403Z"
       }
      ]
     }
@@ -2249,8 +2480,14 @@
        "percent": 100,
        "expectedCompletion": "2025-09-15",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -2264,8 +2501,14 @@
        "percent": 100,
        "expectedCompletion": "2025-12-26",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -2279,7 +2522,10 @@
        "percent": 100,
        "expectedCompletion": "2026-02-14",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -2293,7 +2539,10 @@
        "percent": 100,
        "expectedCompletion": "2026-03-31",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -2307,8 +2556,14 @@
        "percent": 100,
        "expectedCompletion": "2026-05-29",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -2322,8 +2577,14 @@
        "percent": 100,
        "expectedCompletion": "2026-07-07",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -2337,7 +2598,10 @@
        "percent": 100,
        "expectedCompletion": "2026-08-26",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -2411,9 +2675,17 @@
         "status": "Verified",
         "summary": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "finishing-completed.jpg"
+         {
+          "name": "finishing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "finishing-test-report.pdf"
+        "report": [
+         {
+          "name": "finishing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Flooring",
@@ -2421,9 +2693,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -2431,9 +2706,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -2441,9 +2719,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -2451,9 +2737,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -2461,9 +2755,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -2471,9 +2768,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -2481,9 +2786,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -2491,9 +2804,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -2688,74 +3009,134 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000328.pdf",
-        "BOQ-000328.xlsx"
+        {
+         "name": "FQ-000328.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000328.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000328-signed.pdf"
+        {
+         "name": "TPA-000328-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000328/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000328/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf",
-        "Final-structural-inspection-000328.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "Final-structural-inspection-000328.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -3138,26 +3519,48 @@
         "name": "Architectural Plan",
         "status": "Approved",
         "files": [
-         "Design-A-rev2.pdf"
+         {
+          "name": "Design-A-rev2.pdf",
+          "id": ""
+         }
         ]
        },
        {
         "name": "3D Elevation",
         "status": "Approved",
         "files": [
-         "Design-A-elevation.jpg"
+         {
+          "name": "Design-A-elevation.jpg",
+          "id": ""
+         }
         ]
        },
        {
         "name": "Structural & MEP Design",
         "status": "Technical design completed",
-        "files": []
+        "files": [
+         {
+          "name": "Structural-drawings.pdf",
+          "id": ""
+         },
+         {
+          "name": "Electrical-layout.pdf",
+          "id": ""
+         },
+         {
+          "name": "Plumbing-layout.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "name": "Final Material Specifications",
         "status": "Approved",
         "files": [
-         "FQ-000147.pdf"
+         {
+          "name": "FQ-000147.pdf",
+          "id": ""
+         }
         ]
        }
       ],
@@ -3182,60 +3585,96 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000147.pdf",
-        "BOQ-000147.xlsx"
+        {
+         "name": "FQ-000147.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000147.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Ultra Luxury package specification.pdf"
+        {
+         "name": "Ultra Luxury package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000147-signed.pdf"
+        {
+         "name": "TPA-000147-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000147/2026",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000147/2026",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -3277,19 +3716,19 @@
          "Customer confirmation"
         ],
         "team": "Architecture",
-        "raisedAt": "2026-11-15T19:28:42.472Z",
-        "nextUpdate": "2026-11-19T06:11:19.932Z",
+        "raisedAt": "2026-11-15T19:29:44.382Z",
+        "nextUpdate": "2026-11-19T05:13:38.403Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-15T19:28:42.472Z",
+          "at": "2026-11-15T19:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Architecture team.",
-          "at": "2026-11-15T20:13:42.472Z",
+          "at": "2026-11-15T20:14:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -3304,12 +3743,12 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1054: Your concern has been assigned to our Architecture team.",
-       "at": "2026-11-15T20:13:42.472Z"
+       "at": "2026-11-15T20:14:44.382Z"
       },
       {
        "kind": "progress",
        "text": "Your project is at: Handover to construction.",
-       "at": "2026-10-26T04:41:19.932Z"
+       "at": "2026-10-26T03:43:38.403Z"
       }
      ]
     }
@@ -3431,8 +3870,14 @@
        "percent": 100,
        "expectedCompletion": "2026-02-05",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -3446,8 +3891,14 @@
        "percent": 100,
        "expectedCompletion": "2026-05-04",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -3461,7 +3912,10 @@
        "percent": 100,
        "expectedCompletion": "2026-06-17",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -3475,7 +3929,10 @@
        "percent": 100,
        "expectedCompletion": "2026-07-25",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -3489,8 +3946,14 @@
        "percent": 100,
        "expectedCompletion": "2026-09-15",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -3504,8 +3967,14 @@
        "percent": 100,
        "expectedCompletion": "2026-10-18",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -3519,7 +3988,10 @@
        "percent": 40,
        "expectedCompletion": "2026-12-01",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -3593,9 +4065,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -3603,9 +4078,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plaster-rectified.jpg"
+         {
+          "name": "plaster-rectified.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -3613,9 +4091,12 @@
         "status": "Verified",
         "summary": "Observations on plastering: Work completed as per the approved (GFC) drawings and specifications. Rectified and re-inspected.",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -3623,9 +4104,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -3633,9 +4122,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -3643,9 +4140,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -3653,9 +4153,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -3663,9 +4171,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -3673,9 +4189,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -3854,6 +4378,7 @@
         "id": "pm-change-DCR-001",
         "title": "Design change request DCR-001",
         "description": "Replace the living room false ceiling with a cove-lit gypsum ceiling and add two pendant points. (cost impact \u20b91.85 L, 6 days)",
+        "files": [],
         "since": "2026-11-09"
        }
       ],
@@ -3865,73 +4390,130 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000398.pdf",
-        "BOQ-000398.xlsx"
+        {
+         "name": "FQ-000398.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000398.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Luxury package specification.pdf"
+        {
+         "name": "Luxury package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000398-signed.pdf"
+        {
+         "name": "TPA-000398-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000398/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000398/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -3968,29 +4550,29 @@
          "Customer confirmation"
         ],
         "team": "Quality Assurance",
-        "raisedAt": "2026-11-16T00:28:42.472Z",
-        "nextUpdate": "2026-11-16T05:28:42.472Z",
+        "raisedAt": "2026-11-16T00:29:44.382Z",
+        "nextUpdate": "2026-11-16T05:29:44.382Z",
         "escalated": true,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-16T00:28:42.472Z",
+          "at": "2026-11-16T00:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Quality Assurance team.",
-          "at": "2026-11-16T01:08:42.472Z",
+          "at": "2026-11-16T01:09:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Update: contractor told to stop work near the boundary and secure the scaffolding. We will update you on the next steps.",
-          "at": "2026-11-16T02:28:42.472Z",
+          "at": "2026-11-16T02:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "We have escalated your request to our senior team so that it is resolved quickly.",
-          "at": "2026-11-16T03:40:42.472Z",
+          "at": "2026-11-16T03:41:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -4010,7 +4592,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1049: We have escalated your request to our senior team so that it is resolved quickly.",
-       "at": "2026-11-16T03:40:42.472Z"
+       "at": "2026-11-16T03:41:44.382Z"
       },
       {
        "kind": "payment",
@@ -4375,7 +4957,10 @@
         "name": "3D Elevation",
         "status": "In design",
         "files": [
-         "Design-A-elevation.jpg"
+         {
+          "name": "Design-A-elevation.jpg",
+          "id": ""
+         }
         ]
        },
        {
@@ -4405,7 +4990,10 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -4437,7 +5025,10 @@
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -4484,19 +5075,19 @@
          "Customer confirmation"
         ],
         "team": "Architecture",
-        "raisedAt": "2026-11-15T08:28:42.472Z",
-        "nextUpdate": "2026-11-17T02:28:42.472Z",
+        "raisedAt": "2026-11-15T08:29:44.382Z",
+        "nextUpdate": "2026-11-17T02:29:44.382Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-15T08:28:42.472Z",
+          "at": "2026-11-15T08:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Architecture team.",
-          "at": "2026-11-15T09:13:42.472Z",
+          "at": "2026-11-15T09:14:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -4511,7 +5102,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1041: Your concern has been assigned to our Architecture team.",
-       "at": "2026-11-15T09:13:42.472Z"
+       "at": "2026-11-15T09:14:44.382Z"
       },
       {
        "kind": "payment",
@@ -4521,7 +5112,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Design.",
-       "at": "2026-10-21T04:41:19.932Z"
+       "at": "2026-10-21T03:43:38.403Z"
       }
      ]
     }
@@ -4643,8 +5234,14 @@
        "percent": 100,
        "expectedCompletion": "2025-10-09",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -4658,8 +5255,14 @@
        "percent": 100,
        "expectedCompletion": "2026-01-15",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -4673,7 +5276,10 @@
        "percent": 100,
        "expectedCompletion": "2026-03-05",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -4687,7 +5293,10 @@
        "percent": 100,
        "expectedCompletion": "2026-04-16",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -4701,8 +5310,14 @@
        "percent": 100,
        "expectedCompletion": "2026-06-13",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -4716,8 +5331,14 @@
        "percent": 100,
        "expectedCompletion": "2026-07-20",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -4731,7 +5352,10 @@
        "percent": 100,
        "expectedCompletion": "2026-09-07",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -4805,9 +5429,17 @@
         "status": "Verified",
         "summary": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "finishing-completed.jpg"
+         {
+          "name": "finishing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "finishing-test-report.pdf"
+        "report": [
+         {
+          "name": "finishing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Flooring",
@@ -4815,9 +5447,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -4825,9 +5460,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -4835,9 +5473,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -4845,9 +5491,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -4855,9 +5509,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -4865,9 +5522,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -4875,9 +5540,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -4885,9 +5558,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -5089,74 +5770,134 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000342.pdf",
-        "BOQ-000342.xlsx"
+        {
+         "name": "FQ-000342.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000342.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000342-signed.pdf"
+        {
+         "name": "TPA-000342-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000342/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000342/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf",
-        "Final-structural-inspection-000342.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "Final-structural-inspection-000342.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -5193,19 +5934,19 @@
          "Customer confirmation"
         ],
         "team": "Liaison",
-        "raisedAt": "2026-11-13T21:28:42.472Z",
-        "nextUpdate": "2026-11-19T21:28:42.472Z",
+        "raisedAt": "2026-11-13T21:29:44.382Z",
+        "nextUpdate": "2026-11-19T21:29:44.382Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-13T21:28:42.472Z",
+          "at": "2026-11-13T21:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Liaison team.",
-          "at": "2026-11-13T22:13:42.472Z",
+          "at": "2026-11-13T22:14:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -5220,7 +5961,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1051: Your concern has been assigned to our Liaison team.",
-       "at": "2026-11-13T22:13:42.472Z"
+       "at": "2026-11-13T22:14:44.382Z"
       },
       {
        "kind": "payment",
@@ -5637,7 +6378,10 @@
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -5679,7 +6423,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Project handover to Architecture.",
-       "at": "2026-10-25T02:41:19.932Z"
+       "at": "2026-10-25T01:43:38.403Z"
       }
      ]
     }
@@ -6056,61 +6800,100 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000109.pdf",
-        "BOQ-000109.xlsx"
+        {
+         "name": "FQ-000109.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000109.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000109-signed.pdf"
+        {
+         "name": "TPA-000109-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000109/2026",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000109/2026",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -6142,7 +6925,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-24T22:41:19.932Z"
+       "at": "2026-10-24T21:43:38.403Z"
       }
      ]
     }
@@ -6498,26 +7281,48 @@
         "name": "Architectural Plan",
         "status": "Approved",
         "files": [
-         "Design-A-rev2.pdf"
+         {
+          "name": "Design-A-rev2.pdf",
+          "id": ""
+         }
         ]
        },
        {
         "name": "3D Elevation",
         "status": "Approved",
         "files": [
-         "Design-A-elevation.jpg"
+         {
+          "name": "Design-A-elevation.jpg",
+          "id": ""
+         }
         ]
        },
        {
         "name": "Structural & MEP Design",
         "status": "Technical design completed",
-        "files": []
+        "files": [
+         {
+          "name": "Structural-drawings.pdf",
+          "id": ""
+         },
+         {
+          "name": "Electrical-layout.pdf",
+          "id": ""
+         },
+         {
+          "name": "Plumbing-layout.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "name": "Final Material Specifications",
         "status": "Approved",
         "files": [
-         "FQ-000152.pdf"
+         {
+          "name": "FQ-000152.pdf",
+          "id": ""
+         }
         ]
        }
       ],
@@ -6542,52 +7347,82 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000152.pdf",
-        "BOQ-000152.xlsx"
+        {
+         "name": "FQ-000152.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000152.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000152-signed.pdf"
+        {
+         "name": "TPA-000152-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -6629,7 +7464,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Initial payment.",
-       "at": "2026-10-22T04:41:19.932Z"
+       "at": "2026-10-22T03:43:38.403Z"
       }
      ]
     }
@@ -6751,8 +7586,14 @@
        "percent": 100,
        "expectedCompletion": "2025-12-26",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -6766,8 +7607,14 @@
        "percent": 100,
        "expectedCompletion": "2026-03-24",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -6781,7 +7628,10 @@
        "percent": 100,
        "expectedCompletion": "2026-05-07",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -6795,7 +7645,10 @@
        "percent": 100,
        "expectedCompletion": "2026-06-14",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -6809,8 +7662,14 @@
        "percent": 100,
        "expectedCompletion": "2026-08-05",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -6824,8 +7683,14 @@
        "percent": 100,
        "expectedCompletion": "2026-09-07",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -6839,7 +7704,10 @@
        "percent": 100,
        "expectedCompletion": "2026-10-21",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -6913,9 +7781,17 @@
         "status": "Verified",
         "summary": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "finishing-completed.jpg"
+         {
+          "name": "finishing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "finishing-test-report.pdf"
+        "report": [
+         {
+          "name": "finishing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Flooring",
@@ -6923,9 +7799,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -6933,9 +7812,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -6943,9 +7825,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -6953,9 +7843,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -6963,9 +7861,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -6973,9 +7874,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -6983,9 +7892,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -6993,9 +7910,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -7190,73 +8115,130 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000386.pdf",
-        "BOQ-000386.xlsx"
+        {
+         "name": "FQ-000386.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000386.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Basic package specification.pdf"
+        {
+         "name": "Basic package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000386-signed.pdf"
+        {
+         "name": "TPA-000386-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000386/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000386/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -7293,24 +8275,24 @@
          "Customer confirmation"
         ],
         "team": "Quality Assurance",
-        "raisedAt": "2026-11-15T15:28:42.472Z",
-        "nextUpdate": "2026-11-16T09:28:42.472Z",
+        "raisedAt": "2026-11-15T15:29:44.382Z",
+        "nextUpdate": "2026-11-16T09:29:44.382Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-15T15:28:42.472Z",
+          "at": "2026-11-15T15:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Quality Assurance team.",
-          "at": "2026-11-15T16:13:42.472Z",
+          "at": "2026-11-15T16:14:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Update: site inspection scheduled. We will update you on the next steps.",
-          "at": "2026-11-15T17:43:42.472Z",
+          "at": "2026-11-15T17:44:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -7328,7 +8310,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1043: Update: site inspection scheduled. We will update you on the next steps.",
-       "at": "2026-11-15T17:43:42.472Z"
+       "at": "2026-11-15T17:44:44.382Z"
       },
       {
        "kind": "progress",
@@ -7455,8 +8437,14 @@
        "percent": 100,
        "expectedCompletion": "2025-11-02",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -7470,8 +8458,14 @@
        "percent": 100,
        "expectedCompletion": "2026-02-04",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -7485,7 +8479,10 @@
        "percent": 100,
        "expectedCompletion": "2026-03-24",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -7499,7 +8496,10 @@
        "percent": 100,
        "expectedCompletion": "2026-05-04",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -7513,8 +8513,14 @@
        "percent": 100,
        "expectedCompletion": "2026-06-28",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -7528,8 +8534,14 @@
        "percent": 100,
        "expectedCompletion": "2026-08-03",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -7543,7 +8555,10 @@
        "percent": 100,
        "expectedCompletion": "2026-09-19",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -7617,9 +8632,17 @@
         "status": "Verified",
         "summary": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "finishing-completed.jpg"
+         {
+          "name": "finishing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "finishing-test-report.pdf"
+        "report": [
+         {
+          "name": "finishing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Flooring",
@@ -7627,9 +8650,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -7637,9 +8663,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -7647,9 +8676,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -7657,9 +8694,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -7667,9 +8712,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -7677,9 +8725,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -7687,9 +8743,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -7697,9 +8761,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -7894,74 +8966,134 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000355.pdf",
-        "BOQ-000355.xlsx"
+        {
+         "name": "FQ-000355.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000355.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Luxury package specification.pdf"
+        {
+         "name": "Luxury package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000355-signed.pdf"
+        {
+         "name": "TPA-000355-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000355/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000355/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf",
-        "Final-structural-inspection-000355.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "Final-structural-inspection-000355.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -7998,39 +9130,39 @@
          "Customer confirmation"
         ],
         "team": "PM / QA",
-        "raisedAt": "2026-11-13T06:28:42.472Z",
-        "nextUpdate": "2026-11-16T06:11:19.932Z",
+        "raisedAt": "2026-11-13T06:29:44.382Z",
+        "nextUpdate": "2026-11-16T05:13:38.403Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-13T06:28:42.472Z",
+          "at": "2026-11-13T06:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our PM / QA team.",
-          "at": "2026-11-13T07:13:42.472Z",
+          "at": "2026-11-13T07:14:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Main door polished by the contractor.",
-          "at": "2026-11-14T18:28:42.472Z",
+          "at": "2026-11-14T18:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Feedback: Dissatisfied; resolved: No. The scratch is still visible in daylight.",
-          "at": "2026-11-15T07:28:42.472Z",
+          "at": "2026-11-15T07:29:44.382Z",
           "from": "You"
          },
          {
           "text": "We have reopened your request and will review it again.",
-          "at": "2026-11-15T07:28:42.472Z",
+          "at": "2026-11-15T07:29:44.382Z",
           "from": "KENNIX"
          }
         ],
         "feedback": {
-         "at": "2026-11-15T07:28:42.473Z",
+         "at": "2026-11-15T07:29:44.383Z",
          "label": "Dissatisfied",
          "rating": 2,
          "comment": "The scratch is still visible in daylight.",
@@ -8046,7 +9178,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1050: We have reopened your request and will review it again.",
-       "at": "2026-11-15T07:28:42.472Z"
+       "at": "2026-11-15T07:29:44.382Z"
       },
       {
        "kind": "progress",
@@ -8401,14 +9533,20 @@
         "name": "Architectural Plan",
         "status": "Approved",
         "files": [
-         "Design-A-rev2.pdf"
+         {
+          "name": "Design-A-rev2.pdf",
+          "id": ""
+         }
         ]
        },
        {
         "name": "3D Elevation",
         "status": "Approved",
         "files": [
-         "Design-A-elevation.jpg"
+         {
+          "name": "Design-A-elevation.jpg",
+          "id": ""
+         }
         ]
        },
        {
@@ -8443,14 +9581,20 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -8477,7 +9621,10 @@
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -8519,7 +9666,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Structural & MEP design.",
-       "at": "2026-10-20T04:41:19.932Z"
+       "at": "2026-10-20T03:43:38.403Z"
       }
      ]
     }
@@ -8896,61 +10043,100 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000117.pdf",
-        "BOQ-000117.xlsx"
+        {
+         "name": "FQ-000117.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000117.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Luxury package specification.pdf"
+        {
+         "name": "Luxury package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000117-signed.pdf"
+        {
+         "name": "TPA-000117-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000117/2026",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000117/2026",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -8992,34 +10178,34 @@
          "Customer confirmation"
         ],
         "team": "IT Support",
-        "raisedAt": "2026-11-12T00:28:42.472Z",
+        "raisedAt": "2026-11-12T00:29:44.382Z",
         "nextUpdate": null,
         "escalated": false,
         "resolution": "The registered email had a typo; corrected and the code arrived.",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-12T00:28:42.472Z",
+          "at": "2026-11-12T00:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our IT Support team.",
-          "at": "2026-11-12T01:13:42.472Z",
+          "at": "2026-11-12T01:14:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "The registered email had a typo; corrected and the code arrived.",
-          "at": "2026-11-14T03:28:42.472Z",
+          "at": "2026-11-14T03:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Feedback: Satisfied; resolved: Yes.",
-          "at": "2026-11-14T22:28:42.472Z",
+          "at": "2026-11-14T22:29:44.382Z",
           "from": "You"
          }
         ],
         "feedback": {
-         "at": "2026-11-14T22:28:42.473Z",
+         "at": "2026-11-14T22:29:44.383Z",
          "label": "Satisfied",
          "rating": 4,
          "comment": "",
@@ -9035,7 +10221,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-18T03:41:19.932Z"
+       "at": "2026-10-18T02:43:38.403Z"
       }
      ]
     }
@@ -9412,61 +10598,100 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000131.pdf",
-        "BOQ-000131.xlsx"
+        {
+         "name": "FQ-000131.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000131.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000131-signed.pdf"
+        {
+         "name": "TPA-000131-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000131/2026",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000131/2026",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -9498,7 +10723,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-24T05:11:19.932Z"
+       "at": "2026-10-24T04:13:38.403Z"
       }
      ]
     }
@@ -9620,8 +10845,14 @@
        "percent": 100,
        "expectedCompletion": "2026-08-20",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -9635,8 +10866,14 @@
        "percent": 70,
        "expectedCompletion": "2026-11-10",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -9755,9 +10992,12 @@
         "status": "Under Inspection",
         "summary": "Quality verification in progress.",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plinth Work",
@@ -9765,9 +11005,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -9775,9 +11023,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Quality verification in progress.",
@@ -9930,70 +11186,118 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000437.pdf",
-        "BOQ-000437.xlsx"
+        {
+         "name": "FQ-000437.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000437.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000437-signed.pdf"
+        {
+         "name": "TPA-000437-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000437/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000437/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf"
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -10030,24 +11334,24 @@
          "Customer confirmation"
         ],
         "team": "Project Management",
-        "raisedAt": "2026-11-12T20:28:42.472Z",
-        "nextUpdate": "2026-11-16T02:28:42.472Z",
+        "raisedAt": "2026-11-12T20:29:44.382Z",
+        "nextUpdate": "2026-11-16T02:29:44.382Z",
         "escalated": true,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-12T20:28:42.472Z",
+          "at": "2026-11-12T20:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Project Management team.",
-          "at": "2026-11-12T21:13:42.472Z",
+          "at": "2026-11-12T21:14:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "We have escalated your request to our senior team so that it is resolved quickly.",
-          "at": "2026-11-15T12:28:42.472Z",
+          "at": "2026-11-15T12:29:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -10062,7 +11366,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1042: We have escalated your request to our senior team so that it is resolved quickly.",
-       "at": "2026-11-15T12:28:42.472Z"
+       "at": "2026-11-15T12:29:44.382Z"
       },
       {
        "kind": "progress",
@@ -10444,61 +11748,100 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000124.pdf",
-        "BOQ-000124.xlsx"
+        {
+         "name": "FQ-000124.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000124.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000124-signed.pdf"
+        {
+         "name": "TPA-000124-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000124/2026",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000124/2026",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -10530,7 +11873,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-23T04:41:19.932Z"
+       "at": "2026-10-23T03:43:38.403Z"
       }
      ]
     }
@@ -10652,8 +11995,14 @@
        "percent": 100,
        "expectedCompletion": "2026-05-03",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -10667,8 +12016,14 @@
        "percent": 100,
        "expectedCompletion": "2026-07-27",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -10682,7 +12037,10 @@
        "percent": 100,
        "expectedCompletion": "2026-09-07",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -10696,7 +12054,10 @@
        "percent": 100,
        "expectedCompletion": "2026-10-14",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -10710,7 +12071,10 @@
        "percent": 50,
        "expectedCompletion": "2026-12-03",
        "photos": [
-        "waterproofing-week-1.jpg"
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Waterproofing: work under way as per the baseline schedule.",
@@ -10802,9 +12166,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -10812,9 +12184,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -10822,9 +12202,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -10832,9 +12215,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -10842,9 +12233,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -10852,9 +12251,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -11025,72 +12432,126 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000409.pdf",
-        "BOQ-000409.xlsx"
+        {
+         "name": "FQ-000409.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000409.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000409-signed.pdf"
+        {
+         "name": "TPA-000409-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000409/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000409/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf"
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -11127,19 +12588,19 @@
          "Customer confirmation"
         ],
         "team": "Finance",
-        "raisedAt": "2026-11-14T22:28:42.472Z",
-        "nextUpdate": "2026-11-18T22:28:42.472Z",
+        "raisedAt": "2026-11-14T22:29:44.382Z",
+        "nextUpdate": "2026-11-18T22:29:44.382Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-14T22:28:42.472Z",
+          "at": "2026-11-14T22:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Finance team.",
-          "at": "2026-11-14T23:13:42.472Z",
+          "at": "2026-11-14T23:14:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -11154,7 +12615,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1044: Your concern has been assigned to our Finance team.",
-       "at": "2026-11-14T23:13:42.472Z"
+       "at": "2026-11-14T23:14:44.382Z"
       },
       {
        "kind": "payment",
@@ -11286,8 +12747,14 @@
        "percent": 100,
        "expectedCompletion": "2025-08-20",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -11301,8 +12768,14 @@
        "percent": 100,
        "expectedCompletion": "2025-12-05",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -11316,7 +12789,10 @@
        "percent": 100,
        "expectedCompletion": "2026-01-28",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -11330,7 +12806,10 @@
        "percent": 100,
        "expectedCompletion": "2026-03-16",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -11344,8 +12823,14 @@
        "percent": 100,
        "expectedCompletion": "2026-05-18",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -11359,8 +12844,14 @@
        "percent": 100,
        "expectedCompletion": "2026-06-27",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -11374,7 +12865,10 @@
        "percent": 100,
        "expectedCompletion": "2026-08-20",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -11448,9 +12942,17 @@
         "status": "Verified",
         "summary": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "finishing-completed.jpg"
+         {
+          "name": "finishing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "finishing-test-report.pdf"
+        "report": [
+         {
+          "name": "finishing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Flooring",
@@ -11458,9 +12960,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -11468,9 +12973,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -11478,9 +12986,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -11488,9 +13004,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -11498,9 +13022,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -11508,9 +13035,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -11518,9 +13053,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -11528,9 +13071,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -11725,74 +13276,134 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000314.pdf",
-        "BOQ-000314.xlsx"
+        {
+         "name": "FQ-000314.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000314.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000314-signed.pdf"
+        {
+         "name": "TPA-000314-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000314/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000314/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf",
-        "Final-structural-inspection-000314.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "Final-structural-inspection-000314.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -12169,26 +13780,48 @@
         "name": "Architectural Plan",
         "status": "Approved",
         "files": [
-         "Design-A-rev2.pdf"
+         {
+          "name": "Design-A-rev2.pdf",
+          "id": ""
+         }
         ]
        },
        {
         "name": "3D Elevation",
         "status": "Approved",
         "files": [
-         "Design-A-elevation.jpg"
+         {
+          "name": "Design-A-elevation.jpg",
+          "id": ""
+         }
         ]
        },
        {
         "name": "Structural & MEP Design",
         "status": "Technical design completed",
-        "files": []
+        "files": [
+         {
+          "name": "Structural-drawings.pdf",
+          "id": ""
+         },
+         {
+          "name": "Electrical-layout.pdf",
+          "id": ""
+         },
+         {
+          "name": "Plumbing-layout.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "name": "Final Material Specifications",
         "status": "Approved by you; KENNIX sign-off in progress",
         "files": [
-         "FQ-000158.pdf"
+         {
+          "name": "FQ-000158.pdf",
+          "id": ""
+         }
         ]
        }
       ],
@@ -12213,23 +13846,38 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -12251,7 +13899,10 @@
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -12293,7 +13944,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Final quotation.",
-       "at": "2026-10-25T03:11:19.932Z"
+       "at": "2026-10-25T02:13:38.403Z"
       }
      ]
     }
@@ -12415,8 +14066,14 @@
        "percent": 100,
        "expectedCompletion": "2025-12-01",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -12430,8 +14087,14 @@
        "percent": 100,
        "expectedCompletion": "2026-03-02",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -12445,7 +14108,10 @@
        "percent": 100,
        "expectedCompletion": "2026-04-16",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -12459,7 +14125,10 @@
        "percent": 100,
        "expectedCompletion": "2026-05-26",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -12473,8 +14142,14 @@
        "percent": 100,
        "expectedCompletion": "2026-07-18",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -12488,8 +14163,14 @@
        "percent": 100,
        "expectedCompletion": "2026-08-21",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -12503,7 +14184,10 @@
        "percent": 100,
        "expectedCompletion": "2026-10-06",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -12577,9 +14261,17 @@
         "status": "Verified",
         "summary": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "finishing-completed.jpg"
+         {
+          "name": "finishing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "finishing-test-report.pdf"
+        "report": [
+         {
+          "name": "finishing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Flooring",
@@ -12587,9 +14279,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -12597,9 +14292,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -12607,9 +14305,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -12617,9 +14323,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -12627,9 +14341,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -12637,9 +14354,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -12647,9 +14372,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -12657,9 +14390,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -12854,74 +14595,134 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000371.pdf",
-        "BOQ-000371.xlsx"
+        {
+         "name": "FQ-000371.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000371.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000371-signed.pdf"
+        {
+         "name": "TPA-000371-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000371/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000371/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf",
-        "Final-structural-inspection-000371.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "Final-structural-inspection-000371.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -12958,24 +14759,24 @@
          "Customer confirmation"
         ],
         "team": "PM / QA",
-        "raisedAt": "2026-11-11T04:28:42.472Z",
-        "nextUpdate": "2026-11-16T04:28:42.472Z",
+        "raisedAt": "2026-11-11T04:29:44.382Z",
+        "nextUpdate": "2026-11-16T04:29:44.382Z",
         "escalated": false,
         "resolution": "The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-11T04:28:42.472Z",
+          "at": "2026-11-11T04:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our PM / QA team.",
-          "at": "2026-11-11T05:13:42.472Z",
+          "at": "2026-11-11T05:14:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
-          "at": "2026-11-12T00:28:42.472Z",
+          "at": "2026-11-12T00:29:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -12990,7 +14791,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1055: The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
-       "at": "2026-11-12T00:28:42.472Z"
+       "at": "2026-11-12T00:29:44.382Z"
       },
       {
        "kind": "progress",
@@ -13372,7 +15173,10 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -13404,7 +15208,10 @@
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -13446,7 +15253,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Land and soil checks.",
-       "at": "2026-10-18T04:41:19.932Z"
+       "at": "2026-10-18T03:43:38.403Z"
       }
      ]
     }
@@ -13796,26 +15603,48 @@
         "name": "Architectural Plan",
         "status": "Approved",
         "files": [
-         "Design-A-rev2.pdf"
+         {
+          "name": "Design-A-rev2.pdf",
+          "id": ""
+         }
         ]
        },
        {
         "name": "3D Elevation",
         "status": "Approved",
         "files": [
-         "Design-A-elevation.jpg"
+         {
+          "name": "Design-A-elevation.jpg",
+          "id": ""
+         }
         ]
        },
        {
         "name": "Structural & MEP Design",
         "status": "Technical design completed",
-        "files": []
+        "files": [
+         {
+          "name": "Structural-drawings.pdf",
+          "id": ""
+         },
+         {
+          "name": "Electrical-layout.pdf",
+          "id": ""
+         },
+         {
+          "name": "Plumbing-layout.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "name": "Final Material Specifications",
         "status": "Approved",
         "files": [
-         "FQ-000139.pdf"
+         {
+          "name": "FQ-000139.pdf",
+          "id": ""
+         }
         ]
        }
       ],
@@ -13840,60 +15669,96 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000139.pdf",
-        "BOQ-000139.xlsx"
+        {
+         "name": "FQ-000139.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000139.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Basic package specification.pdf"
+        {
+         "name": "Basic package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000139-signed.pdf"
+        {
+         "name": "TPA-000139-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000139/2026",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000139/2026",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -13935,34 +15800,34 @@
          "Customer confirmation"
         ],
         "team": "Respective department",
-        "raisedAt": "2026-11-09T22:28:42.472Z",
+        "raisedAt": "2026-11-09T22:29:44.382Z",
         "nextUpdate": null,
         "escalated": false,
         "resolution": "Signed tri-party agreement TPA-000139 shared by email and in the portal.",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-09T22:28:42.472Z",
+          "at": "2026-11-09T22:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Respective department team.",
-          "at": "2026-11-09T23:13:42.472Z",
+          "at": "2026-11-09T23:14:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Signed tri-party agreement TPA-000139 shared by email and in the portal.",
-          "at": "2026-11-13T02:28:42.472Z",
+          "at": "2026-11-13T02:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Feedback: Very satisfied; resolved: Yes. Quick response, thank you.",
-          "at": "2026-11-14T07:28:42.472Z",
+          "at": "2026-11-14T07:29:44.382Z",
           "from": "You"
          }
         ],
         "feedback": {
-         "at": "2026-11-14T07:28:42.473Z",
+         "at": "2026-11-14T07:29:44.383Z",
          "label": "Very satisfied",
          "rating": 5,
          "comment": "Quick response, thank you.",
@@ -13978,7 +15843,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-21T23:41:19.932Z"
+       "at": "2026-10-21T22:43:38.403Z"
       }
      ]
     }
@@ -14385,7 +16250,10 @@
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -14427,7 +16295,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Requirement gathering.",
-       "at": "2026-10-16T00:41:19.932Z"
+       "at": "2026-10-15T23:43:38.403Z"
       }
      ]
     }
@@ -14549,8 +16417,14 @@
        "percent": 100,
        "expectedCompletion": "2024-12-10",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -14564,8 +16438,14 @@
        "percent": 100,
        "expectedCompletion": "2025-02-23",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -14579,7 +16459,10 @@
        "percent": 100,
        "expectedCompletion": "2025-04-02",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -14593,7 +16476,10 @@
        "percent": 100,
        "expectedCompletion": "2025-05-05",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -14607,8 +16493,14 @@
        "percent": 100,
        "expectedCompletion": "2025-06-19",
        "photos": [
-        "plastering-week-1.jpg",
-        "waterproofing-week-1.jpg"
+        {
+         "name": "plastering-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plastering: work under way as per the baseline schedule.",
@@ -14622,8 +16514,14 @@
        "percent": 100,
        "expectedCompletion": "2025-07-17",
        "photos": [
-        "flooring-month.pdf",
-        "flooring-week-1.jpg"
+        {
+         "name": "flooring-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "flooring-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Flooring progressing; planned vs actual updated.",
@@ -14637,7 +16535,10 @@
        "percent": 100,
        "expectedCompletion": "2025-08-24",
        "photos": [
-        "finishing-week-1.jpg"
+        {
+         "name": "finishing-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Painting & Finishing: work under way as per the baseline schedule.",
@@ -14711,9 +16612,17 @@
         "status": "Verified",
         "summary": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "finishing-completed.jpg"
+         {
+          "name": "finishing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "finishing-test-report.pdf"
+        "report": [
+         {
+          "name": "finishing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Flooring",
@@ -14721,9 +16630,12 @@
         "status": "Verified",
         "summary": "Flooring inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "flooring-completed.jpg"
+         {
+          "name": "flooring-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Plastering",
@@ -14731,9 +16643,12 @@
         "status": "Verified",
         "summary": "Plastering inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plastering-completed.jpg"
+         {
+          "name": "plastering-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Waterproofing",
@@ -14741,9 +16656,17 @@
         "status": "Verified",
         "summary": "Waterproofing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "waterproofing-completed.jpg"
+         {
+          "name": "waterproofing-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "waterproofing-test-report.pdf"
+        "report": [
+         {
+          "name": "waterproofing-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "MEP Work",
@@ -14751,9 +16674,17 @@
         "status": "Verified",
         "summary": "MEP Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "mep-test-report.pdf"
+        "report": [
+         {
+          "name": "mep-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -14761,9 +16692,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -14771,9 +16705,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -14781,9 +16723,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -14791,9 +16741,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Painting & Finishing inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
@@ -14988,82 +16946,148 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000388.pdf",
-        "BOQ-000388.xlsx"
+        {
+         "name": "FQ-000388.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000388.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Standard package specification.pdf"
+        {
+         "name": "Standard package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000388-signed.pdf"
+        {
+         "name": "TPA-000388-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000388/2024",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000388/2024",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "finishing-test-report.pdf",
-        "waterproofing-test-report.pdf",
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf",
-        "Final-structural-inspection-000388.pdf"
+        {
+         "name": "finishing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "waterproofing-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "Final-structural-inspection-000388.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Handover & Warranty Documents",
        "status": "Available",
        "files": [
-        "Handover-certificate-000388-signed.pdf",
-        "Warranty-register-000388.pdf"
+        {
+         "name": "Handover-certificate-000388-signed.pdf",
+         "id": ""
+        },
+        {
+         "name": "Warranty-register-000388.pdf",
+         "id": ""
+        }
        ]
       }
      ],
@@ -15102,34 +17126,34 @@
          "Customer confirmation"
         ],
         "team": "PM / QA",
-        "raisedAt": "2026-11-03T16:28:42.472Z",
+        "raisedAt": "2026-11-03T16:29:44.382Z",
         "nextUpdate": null,
         "escalated": false,
         "resolution": "Appreciation shared with the project team.",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-03T16:28:42.472Z",
+          "at": "2026-11-03T16:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our PM / QA team.",
-          "at": "2026-11-03T17:13:42.472Z",
+          "at": "2026-11-03T17:14:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Appreciation shared with the project team.",
-          "at": "2026-11-09T23:28:42.472Z",
+          "at": "2026-11-09T23:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Feedback: Very satisfied; resolved: Yes. Very happy with the house.",
-          "at": "2026-11-12T10:28:42.472Z",
+          "at": "2026-11-12T10:29:44.382Z",
           "from": "You"
          }
         ],
         "feedback": {
-         "at": "2026-11-12T10:28:42.473Z",
+         "at": "2026-11-12T10:29:44.383Z",
          "label": "Very satisfied",
          "rating": 5,
          "comment": "Very happy with the house.",
@@ -15267,8 +17291,14 @@
        "percent": 100,
        "expectedCompletion": "2026-05-29",
        "photos": [
-        "plinth-week-1.jpg",
-        "foundation-week-1.jpg"
+        {
+         "name": "plinth-week-1.jpg",
+         "id": ""
+        },
+        {
+         "name": "foundation-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Plinth Work: work under way as per the baseline schedule.",
@@ -15282,8 +17312,14 @@
        "percent": 100,
        "expectedCompletion": "2026-08-20",
        "photos": [
-        "structure-month.pdf",
-        "structure-week-1.jpg"
+        {
+         "name": "structure-month.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Month summary: Structural Work progressing; planned vs actual updated.",
@@ -15297,7 +17333,10 @@
        "percent": 100,
        "expectedCompletion": "2026-10-01",
        "photos": [
-        "masonry-week-1.jpg"
+        {
+         "name": "masonry-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "Masonry Work: work under way as per the baseline schedule.",
@@ -15311,7 +17350,10 @@
        "percent": 60,
        "expectedCompletion": "2026-11-06",
        "photos": [
-        "mep-week-1.jpg"
+        {
+         "name": "mep-week-1.jpg",
+         "id": ""
+        }
        ],
        "update": {
         "text": "MEP Work: work under way as per the baseline schedule.",
@@ -15412,9 +17454,17 @@
         "status": "Rectification in Progress",
         "summary": "Observations on mep work: Hold point 9: Plumbing Pressure Testing. The contractor is addressing them.",
         "photos": [
-         "mep-completed.jpg"
+         {
+          "name": "mep-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "Pressure-test-record.pdf"
+        "report": [
+         {
+          "name": "Pressure-test-record.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Masonry Work",
@@ -15422,9 +17472,12 @@
         "status": "Verified",
         "summary": "Masonry Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "masonry-completed.jpg"
+         {
+          "name": "masonry-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": ""
+        "report": []
        },
        {
         "stage": "Structural Work",
@@ -15432,9 +17485,17 @@
         "status": "Verified",
         "summary": "Structural Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "structure-completed.jpg"
+         {
+          "name": "structure-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "structure-test-report.pdf"
+        "report": [
+         {
+          "name": "structure-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Plinth Work",
@@ -15442,9 +17503,17 @@
         "status": "Verified",
         "summary": "Plinth Work inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "plinth-completed.jpg"
+         {
+          "name": "plinth-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "plinth-test-report.pdf"
+        "report": [
+         {
+          "name": "plinth-test-report.pdf",
+          "id": ""
+         }
+        ]
        },
        {
         "stage": "Foundation",
@@ -15452,9 +17521,17 @@
         "status": "Verified",
         "summary": "Foundation inspection completed and clearance issued by the designated Quality Engineer (Anjali Rao).",
         "photos": [
-         "foundation-completed.jpg"
+         {
+          "name": "foundation-completed.jpg",
+          "id": ""
+         }
         ],
-        "report": "foundation-test-report.pdf"
+        "report": [
+         {
+          "name": "foundation-test-report.pdf",
+          "id": ""
+         }
+        ]
        }
       ],
       "latestUpdate": "Observations on mep work: Hold point 9: Plumbing Pressure Testing. The contractor is addressing them.",
@@ -15619,71 +17696,122 @@
        "name": "Customer Requirement Form",
        "status": "Available",
        "files": [
-        "Customer-requirement-form.pdf"
+        {
+         "name": "Customer-requirement-form.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Approved Architectural Drawings",
        "status": "Available",
        "files": [
-        "Design-A-rev2.pdf"
+        {
+         "name": "Design-A-rev2.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Structural & MEP Drawings",
        "status": "Available",
        "files": [
-        "Structural-drawings.pdf",
-        "Electrical-layout.pdf",
-        "Plumbing-layout.pdf",
-        "Coordinated-set-R1.pdf"
+        {
+         "name": "Structural-drawings.pdf",
+         "id": ""
+        },
+        {
+         "name": "Electrical-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Plumbing-layout.pdf",
+         "id": ""
+        },
+        {
+         "name": "Coordinated-set-R1.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Final Quotation & BOQ",
        "status": "Available",
        "files": [
-        "FQ-000421.pdf",
-        "BOQ-000421.xlsx"
+        {
+         "name": "FQ-000421.pdf",
+         "id": ""
+        },
+        {
+         "name": "BOQ-000421.xlsx",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Material Specifications",
        "status": "Available",
        "files": [
-        "Luxury package specification.pdf"
+        {
+         "name": "Luxury package specification.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Tri-Party Agreement",
        "status": "Available",
        "files": [
-        "TPA-000421-signed.pdf"
+        {
+         "name": "TPA-000421-signed.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Payment Schedule & Receipts",
        "status": "Available",
        "files": [
-        "Payment-schedule.pdf"
+        {
+         "name": "Payment-schedule.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Statutory Approvals",
        "status": "Available",
        "files": [
-        "BP/000421/2025",
-        "GFC-drawings.pdf"
+        {
+         "name": "BP/000421/2025",
+         "id": ""
+        },
+        {
+         "name": "GFC-drawings.pdf",
+         "id": ""
+        }
        ]
       },
       {
        "name": "Quality Inspection Reports",
        "status": "Available",
        "files": [
-        "mep-test-report.pdf",
-        "structure-test-report.pdf",
-        "plinth-test-report.pdf",
-        "foundation-test-report.pdf"
+        {
+         "name": "mep-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "structure-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "plinth-test-report.pdf",
+         "id": ""
+        },
+        {
+         "name": "foundation-test-report.pdf",
+         "id": ""
+        }
        ]
       },
       {
@@ -15720,24 +17848,24 @@
          "Customer confirmation"
         ],
         "team": "MEP",
-        "raisedAt": "2026-11-14T12:28:42.472Z",
-        "nextUpdate": "2026-11-15T02:28:42.472Z",
+        "raisedAt": "2026-11-14T12:29:44.382Z",
+        "nextUpdate": "2026-11-15T02:29:44.382Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-14T12:28:42.472Z",
+          "at": "2026-11-14T12:29:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our MEP team.",
-          "at": "2026-11-14T13:13:42.472Z",
+          "at": "2026-11-14T13:14:44.382Z",
           "from": "KENNIX"
          },
          {
           "text": "Please confirm the locations of the four extra points on the first-floor plan we shared on WhatsApp.",
-          "at": "2026-11-14T14:43:42.472Z",
+          "at": "2026-11-14T14:44:44.382Z",
           "from": "KENNIX"
          }
         ],
@@ -15752,7 +17880,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1046: Please confirm the locations of the four extra points on the first-floor plan we shared on WhatsApp.",
-       "at": "2026-11-14T14:43:42.472Z"
+       "at": "2026-11-14T14:44:44.382Z"
       },
       {
        "kind": "progress",

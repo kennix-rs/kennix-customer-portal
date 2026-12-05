@@ -1,8 +1,9 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
-import { beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import App from '../App'
+import { FileLinks } from '../components/files'
 import { AccountProvider } from '../contexts/AccountContext'
 import { ToastProvider } from '../contexts/ToastContext'
 
@@ -41,5 +42,37 @@ describe('customer account', () => {
     await user.click(screen.getByRole('button', { name: 'Submit request' }))
     expect(await screen.findByText(/Plinth timeline — Received/, {}, { timeout: 8000 })).toBeInTheDocument()
     expect(screen.getByText('KEN-TKT-1056')).toBeInTheDocument()
+  })
+
+  describe('files (CRM corrections, item 10)', () => {
+    afterEach(() => vi.restoreAllMocks())
+
+    it('opens an uploaded file in a new tab through its link; a file kept by name only shows the name', async () => {
+      const { accountService } = await import('../services/accountService')
+      const tab = { opener: {}, location: { href: '' }, close: vi.fn() }
+      vi.spyOn(window, 'open').mockReturnValue(tab as unknown as Window)
+      vi.spyOn(accountService, 'fileLink').mockResolvedValue('https://files.example/plan.pdf?signature=1')
+      const user = userEvent.setup()
+      render(<ToastProvider><FileLinks files={[{ id: '0b7c2f1e-3a4d-4e5f-8a9b-0c1d2e3f4a5b', name: 'Design-A-rev3.pdf' }, { id: '', name: 'Payment-schedule.pdf' }]}/></ToastProvider>)
+      expect(screen.queryByRole('button', { name: /Payment-schedule\.pdf/ })).not.toBeInTheDocument()
+      expect(screen.getByText('Payment-schedule.pdf')).toBeInTheDocument()
+      await user.click(screen.getByRole('button', { name: /Design-A-rev3\.pdf/ }))
+      await vi.waitFor(() => expect(tab.location.href).toBe('https://files.example/plan.pdf?signature=1'))
+      expect(accountService.fileLink).toHaveBeenCalledWith('0b7c2f1e-3a4d-4e5f-8a9b-0c1d2e3f4a5b')
+      expect(tab.opener).toBeNull()
+    })
+
+    it('closes the new tab and explains when the file can’t be opened', async () => {
+      const { accountService } = await import('../services/accountService')
+      const tab = { opener: {}, location: { href: '' }, close: vi.fn() }
+      vi.spyOn(window, 'open').mockReturnValue(tab as unknown as Window)
+      vi.spyOn(accountService, 'fileLink').mockRejectedValue(new Error('File not found'))
+      const user = userEvent.setup()
+      render(<ToastProvider><FileLinks files={[{ id: '0b7c2f1e-3a4d-4e5f-8a9b-0c1d2e3f4a5b', name: 'Design-A-rev3.pdf' }]}/></ToastProvider>)
+      await user.click(screen.getByRole('button', { name: /Design-A-rev3\.pdf/ }))
+      expect(await screen.findByText('Could not open the file')).toBeInTheDocument()
+      expect(screen.getByText('File not found')).toBeInTheDocument()
+      expect(tab.close).toHaveBeenCalled()
+    })
   })
 })

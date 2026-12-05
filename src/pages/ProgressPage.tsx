@@ -1,5 +1,6 @@
 import { Camera } from 'lucide-react'
 import { Status } from '../components/account'
+import { FileChip } from '../components/files'
 import { Card, Progress } from '../components/ui'
 import { useAccount } from '../contexts/AccountContext'
 import { formatDate } from '../lib/utils'
@@ -16,7 +17,7 @@ export function ProgressPage() {
       {stage.status !== 'Upcoming' && <div className="mt-2"><Progress value={stage.percent}/><p className="mt-1 text-xs text-slate-500">{stage.percent}% complete{stage.expectedCompletion ? ` · expected ${formatDate(stage.expectedCompletion)}` : ''}</p></div>}
       {stage.status === 'Upcoming' && stage.expectedCompletion && <p className="mt-1 text-xs text-slate-500">Expected completion {formatDate(stage.expectedCompletion)}</p>}
       {stage.update && <p className="mt-2 rounded-lg bg-slate-50 p-3 text-xs text-slate-700"><strong>Project Manager’s update ({formatDate(stage.update.date)}):</strong> {stage.update.text}</p>}
-      {stage.photos.length > 0 && <div className="mt-2 flex flex-wrap gap-2">{stage.photos.map(photo => <span key={photo} className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-2.5 py-1.5 text-[11px] text-slate-600"><Camera size={13}/>{photo}</span>)}</div>}
+      {stage.photos.length > 0 && <div className="mt-2 flex flex-wrap gap-2">{stage.photos.map((photo, index) => <span key={`${photo.id || photo.name}-${index}`} className="inline-flex items-center rounded-lg border border-slate-200 px-2.5 py-1.5 text-[11px]"><FileChip file={photo} icon={<Camera size={13} className="shrink-0"/>}/></span>)}</div>}
       {stage.status !== 'Upcoming' && <p className="mt-2 text-xs text-slate-500">Quality clearance: <Status value={stage.quality}/></p>}
     </Card>)}</div>
     <Card className="mt-6"><div className="section-title"><div><h2>Customer journey tracker</h2></div></div>
