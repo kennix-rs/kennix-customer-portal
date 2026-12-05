@@ -457,14 +457,14 @@
          "Customer confirmation"
         ],
         "team": "Project Management",
-        "raisedAt": "2026-11-16T01:29:35.213Z",
-        "nextUpdate": "2026-11-17T06:29:35.213Z",
+        "raisedAt": "2026-11-16T01:28:42.472Z",
+        "nextUpdate": "2026-11-17T06:28:42.472Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-16T01:29:35.213Z",
+          "at": "2026-11-16T01:28:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -479,7 +479,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1045: We have received your request. Our team is reviewing it and will keep you updated.",
-       "at": "2026-11-16T01:29:35.213Z"
+       "at": "2026-11-16T01:28:42.472Z"
       },
       {
        "kind": "progress",
@@ -1159,19 +1159,19 @@
          "Customer confirmation"
         ],
         "team": "Warranty Support",
-        "raisedAt": "2026-11-15T22:29:35.213Z",
-        "nextUpdate": "2026-11-17T18:33:09.621Z",
+        "raisedAt": "2026-11-15T22:28:42.472Z",
+        "nextUpdate": "2026-11-18T22:28:42.472Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-15T22:29:35.213Z",
+          "at": "2026-11-15T22:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Warranty Support team.",
-          "at": "2026-11-15T23:14:35.213Z",
+          "at": "2026-11-15T23:13:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -1186,7 +1186,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1048: Your concern has been assigned to our Warranty Support team.",
-       "at": "2026-11-15T23:14:35.213Z"
+       "at": "2026-11-15T23:13:42.472Z"
       },
       {
        "kind": "progress",
@@ -1252,8 +1252,8 @@
       "email": "farhan.siddiqui@kennix.in",
       "phone": ""
      },
-     "progress": 5,
-     "currentStage": "Design approval",
+     "progress": 6,
+     "currentStage": "Structural & MEP design",
      "stageStatus": "",
      "journey": [
       {
@@ -1266,11 +1266,11 @@
       },
       {
        "name": "Architecture & Design",
-       "status": "In progress"
+       "status": "Completed"
       },
       {
        "name": "Structural & Technical Design",
-       "status": "Upcoming"
+       "status": "In progress"
       },
       {
        "name": "Quotation & Agreement",
@@ -1539,21 +1539,21 @@
       "items": [
        {
         "name": "Architectural Plan",
-        "status": "Approved by you; KENNIX sign-off in progress",
+        "status": "Approved",
         "files": [
          "Design-A-rev2.pdf"
         ]
        },
        {
         "name": "3D Elevation",
-        "status": "Approved by you; KENNIX sign-off in progress",
+        "status": "Approved",
         "files": [
          "Design-A-elevation.jpg"
         ]
        },
        {
         "name": "Structural & MEP Design",
-        "status": "Upcoming",
+        "status": "In progress",
         "files": []
        },
        {
@@ -1588,8 +1588,10 @@
       },
       {
        "name": "Approved Architectural Drawings",
-       "status": "Not yet available",
-       "files": []
+       "status": "Available",
+       "files": [
+        "Design-A-rev2.pdf"
+       ]
       },
       {
        "name": "Structural & MEP Drawings",
@@ -1635,7 +1637,7 @@
       }
      ],
      "latestUpdate": {
-      "text": "Your project is at: Design approval.",
+      "text": "Your project is at: Structural & MEP design.",
       "date": "2026-11-14T10:30:00.000Z"
      },
      "warranty": null,
@@ -1656,8 +1658,8 @@
       },
       {
        "kind": "progress",
-       "text": "Your project is at: Design approval.",
-       "at": "2026-10-29T16:03:09.621Z"
+       "text": "Your project is at: Structural & MEP design.",
+       "at": "2026-10-26T03:41:19.932Z"
       }
      ]
     }
@@ -2125,7 +2127,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Structural & MEP design.",
-       "at": "2026-10-30T12:03:09.621Z"
+       "at": "2026-10-26T23:41:19.932Z"
       }
      ]
     }
@@ -3275,19 +3277,19 @@
          "Customer confirmation"
         ],
         "team": "Architecture",
-        "raisedAt": "2026-11-15T19:29:35.213Z",
-        "nextUpdate": "2026-11-18T18:33:09.621Z",
+        "raisedAt": "2026-11-15T19:28:42.472Z",
+        "nextUpdate": "2026-11-19T06:11:19.932Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-15T19:29:35.213Z",
+          "at": "2026-11-15T19:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Architecture team.",
-          "at": "2026-11-15T20:14:35.213Z",
+          "at": "2026-11-15T20:13:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -3302,12 +3304,12 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1054: Your concern has been assigned to our Architecture team.",
-       "at": "2026-11-15T20:14:35.213Z"
+       "at": "2026-11-15T20:13:42.472Z"
       },
       {
        "kind": "progress",
        "text": "Your project is at: Handover to construction.",
-       "at": "2026-10-29T17:03:09.621Z"
+       "at": "2026-10-26T04:41:19.932Z"
       }
      ]
     }
@@ -3966,29 +3968,29 @@
          "Customer confirmation"
         ],
         "team": "Quality Assurance",
-        "raisedAt": "2026-11-16T00:29:35.213Z",
-        "nextUpdate": "2026-11-16T05:29:35.213Z",
+        "raisedAt": "2026-11-16T00:28:42.472Z",
+        "nextUpdate": "2026-11-16T05:28:42.472Z",
         "escalated": true,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-16T00:29:35.213Z",
+          "at": "2026-11-16T00:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Quality Assurance team.",
-          "at": "2026-11-16T01:09:35.213Z",
+          "at": "2026-11-16T01:08:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Update: contractor told to stop work near the boundary and secure the scaffolding. We will update you on the next steps.",
-          "at": "2026-11-16T02:29:35.213Z",
+          "at": "2026-11-16T02:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "We have escalated your request to our senior team so that it is resolved quickly.",
-          "at": "2026-11-16T03:41:35.213Z",
+          "at": "2026-11-16T03:40:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -4008,7 +4010,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1049: We have escalated your request to our senior team so that it is resolved quickly.",
-       "at": "2026-11-16T03:41:35.213Z"
+       "at": "2026-11-16T03:40:42.472Z"
       },
       {
        "kind": "payment",
@@ -4482,19 +4484,19 @@
          "Customer confirmation"
         ],
         "team": "Architecture",
-        "raisedAt": "2026-11-15T08:29:35.213Z",
-        "nextUpdate": "2026-11-17T02:29:35.213Z",
+        "raisedAt": "2026-11-15T08:28:42.472Z",
+        "nextUpdate": "2026-11-17T02:28:42.472Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-15T08:29:35.213Z",
+          "at": "2026-11-15T08:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Architecture team.",
-          "at": "2026-11-15T09:14:35.213Z",
+          "at": "2026-11-15T09:13:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -4509,7 +4511,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1041: Your concern has been assigned to our Architecture team.",
-       "at": "2026-11-15T09:14:35.213Z"
+       "at": "2026-11-15T09:13:42.472Z"
       },
       {
        "kind": "payment",
@@ -4519,7 +4521,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Design.",
-       "at": "2026-10-24T17:03:09.621Z"
+       "at": "2026-10-21T04:41:19.932Z"
       }
      ]
     }
@@ -5191,19 +5193,19 @@
          "Customer confirmation"
         ],
         "team": "Liaison",
-        "raisedAt": "2026-11-13T21:29:35.213Z",
-        "nextUpdate": "2026-11-18T18:33:09.621Z",
+        "raisedAt": "2026-11-13T21:28:42.472Z",
+        "nextUpdate": "2026-11-19T21:28:42.472Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-13T21:29:35.213Z",
+          "at": "2026-11-13T21:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Liaison team.",
-          "at": "2026-11-13T22:14:35.213Z",
+          "at": "2026-11-13T22:13:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -5218,7 +5220,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1051: Your concern has been assigned to our Liaison team.",
-       "at": "2026-11-13T22:14:35.213Z"
+       "at": "2026-11-13T22:13:42.472Z"
       },
       {
        "kind": "payment",
@@ -5677,7 +5679,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Project handover to Architecture.",
-       "at": "2026-10-28T15:03:09.621Z"
+       "at": "2026-10-25T02:41:19.932Z"
       }
      ]
     }
@@ -6140,7 +6142,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-28T11:03:09.621Z"
+       "at": "2026-10-24T22:41:19.932Z"
       }
      ]
     }
@@ -6627,7 +6629,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Initial payment.",
-       "at": "2026-10-25T17:03:09.621Z"
+       "at": "2026-10-22T04:41:19.932Z"
       }
      ]
     }
@@ -7291,24 +7293,24 @@
          "Customer confirmation"
         ],
         "team": "Quality Assurance",
-        "raisedAt": "2026-11-15T15:29:35.213Z",
-        "nextUpdate": "2026-11-16T09:29:35.213Z",
+        "raisedAt": "2026-11-15T15:28:42.472Z",
+        "nextUpdate": "2026-11-16T09:28:42.472Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-15T15:29:35.213Z",
+          "at": "2026-11-15T15:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Quality Assurance team.",
-          "at": "2026-11-15T16:14:35.213Z",
+          "at": "2026-11-15T16:13:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Update: site inspection scheduled. We will update you on the next steps.",
-          "at": "2026-11-15T17:44:35.213Z",
+          "at": "2026-11-15T17:43:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -7326,7 +7328,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1043: Update: site inspection scheduled. We will update you on the next steps.",
-       "at": "2026-11-15T17:44:35.213Z"
+       "at": "2026-11-15T17:43:42.472Z"
       },
       {
        "kind": "progress",
@@ -7996,39 +7998,39 @@
          "Customer confirmation"
         ],
         "team": "PM / QA",
-        "raisedAt": "2026-11-13T06:29:35.213Z",
-        "nextUpdate": "2026-11-16T18:33:09.621Z",
+        "raisedAt": "2026-11-13T06:28:42.472Z",
+        "nextUpdate": "2026-11-16T06:11:19.932Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-13T06:29:35.213Z",
+          "at": "2026-11-13T06:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our PM / QA team.",
-          "at": "2026-11-13T07:14:35.213Z",
+          "at": "2026-11-13T07:13:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Main door polished by the contractor.",
-          "at": "2026-11-14T18:29:35.213Z",
+          "at": "2026-11-14T18:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Feedback: Dissatisfied; resolved: No. The scratch is still visible in daylight.",
-          "at": "2026-11-15T07:29:35.213Z",
+          "at": "2026-11-15T07:28:42.472Z",
           "from": "You"
          },
          {
           "text": "We have reopened your request and will review it again.",
-          "at": "2026-11-15T07:29:35.213Z",
+          "at": "2026-11-15T07:28:42.472Z",
           "from": "KENNIX"
          }
         ],
         "feedback": {
-         "at": "2026-11-15T07:29:35.213Z",
+         "at": "2026-11-15T07:28:42.473Z",
          "label": "Dissatisfied",
          "rating": 2,
          "comment": "The scratch is still visible in daylight.",
@@ -8044,7 +8046,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1050: We have reopened your request and will review it again.",
-       "at": "2026-11-15T07:29:35.213Z"
+       "at": "2026-11-15T07:28:42.472Z"
       },
       {
        "kind": "progress",
@@ -8517,7 +8519,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Structural & MEP design.",
-       "at": "2026-10-23T17:03:09.621Z"
+       "at": "2026-10-20T04:41:19.932Z"
       }
      ]
     }
@@ -8990,34 +8992,34 @@
          "Customer confirmation"
         ],
         "team": "IT Support",
-        "raisedAt": "2026-11-12T00:29:35.213Z",
+        "raisedAt": "2026-11-12T00:28:42.472Z",
         "nextUpdate": null,
         "escalated": false,
         "resolution": "The registered email had a typo; corrected and the code arrived.",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-12T00:29:35.213Z",
+          "at": "2026-11-12T00:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our IT Support team.",
-          "at": "2026-11-12T01:14:35.213Z",
+          "at": "2026-11-12T01:13:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "The registered email had a typo; corrected and the code arrived.",
-          "at": "2026-11-14T03:29:35.213Z",
+          "at": "2026-11-14T03:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Feedback: Satisfied; resolved: Yes.",
-          "at": "2026-11-14T22:29:35.213Z",
+          "at": "2026-11-14T22:28:42.472Z",
           "from": "You"
          }
         ],
         "feedback": {
-         "at": "2026-11-14T22:29:35.213Z",
+         "at": "2026-11-14T22:28:42.473Z",
          "label": "Satisfied",
          "rating": 4,
          "comment": "",
@@ -9033,7 +9035,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-21T16:03:09.621Z"
+       "at": "2026-10-18T03:41:19.932Z"
       }
      ]
     }
@@ -9496,7 +9498,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-27T17:33:09.621Z"
+       "at": "2026-10-24T05:11:19.932Z"
       }
      ]
     }
@@ -10028,24 +10030,24 @@
          "Customer confirmation"
         ],
         "team": "Project Management",
-        "raisedAt": "2026-11-12T20:29:35.213Z",
-        "nextUpdate": "2026-11-16T02:29:35.213Z",
+        "raisedAt": "2026-11-12T20:28:42.472Z",
+        "nextUpdate": "2026-11-16T02:28:42.472Z",
         "escalated": true,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-12T20:29:35.213Z",
+          "at": "2026-11-12T20:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Project Management team.",
-          "at": "2026-11-12T21:14:35.213Z",
+          "at": "2026-11-12T21:13:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "We have escalated your request to our senior team so that it is resolved quickly.",
-          "at": "2026-11-15T12:29:35.213Z",
+          "at": "2026-11-15T12:28:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -10060,7 +10062,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1042: We have escalated your request to our senior team so that it is resolved quickly.",
-       "at": "2026-11-15T12:29:35.213Z"
+       "at": "2026-11-15T12:28:42.472Z"
       },
       {
        "kind": "progress",
@@ -10528,7 +10530,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-26T17:03:09.621Z"
+       "at": "2026-10-23T04:41:19.932Z"
       }
      ]
     }
@@ -11125,19 +11127,19 @@
          "Customer confirmation"
         ],
         "team": "Finance",
-        "raisedAt": "2026-11-14T22:29:35.213Z",
-        "nextUpdate": "2026-11-17T18:33:09.621Z",
+        "raisedAt": "2026-11-14T22:28:42.472Z",
+        "nextUpdate": "2026-11-18T22:28:42.472Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-14T22:29:35.213Z",
+          "at": "2026-11-14T22:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Finance team.",
-          "at": "2026-11-14T23:14:35.213Z",
+          "at": "2026-11-14T23:13:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -11152,7 +11154,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1044: Your concern has been assigned to our Finance team.",
-       "at": "2026-11-14T23:14:35.213Z"
+       "at": "2026-11-14T23:13:42.472Z"
       },
       {
        "kind": "payment",
@@ -12291,7 +12293,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Final quotation.",
-       "at": "2026-10-28T15:33:09.621Z"
+       "at": "2026-10-25T03:11:19.932Z"
       }
      ]
     }
@@ -12956,24 +12958,24 @@
          "Customer confirmation"
         ],
         "team": "PM / QA",
-        "raisedAt": "2026-11-11T04:29:35.213Z",
-        "nextUpdate": "2026-11-16T18:33:09.621Z",
+        "raisedAt": "2026-11-11T04:28:42.472Z",
+        "nextUpdate": "2026-11-16T04:28:42.472Z",
         "escalated": false,
         "resolution": "The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-11T04:29:35.213Z",
+          "at": "2026-11-11T04:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our PM / QA team.",
-          "at": "2026-11-11T05:14:35.213Z",
+          "at": "2026-11-11T05:13:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
-          "at": "2026-11-12T00:29:35.213Z",
+          "at": "2026-11-12T00:28:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -12988,7 +12990,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1055: The snag list is under rectification; the bathroom leak (SN-002) is fixed and re-inspected.",
-       "at": "2026-11-12T00:29:35.213Z"
+       "at": "2026-11-12T00:28:42.472Z"
       },
       {
        "kind": "progress",
@@ -13444,7 +13446,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Land and soil checks.",
-       "at": "2026-10-21T17:03:09.621Z"
+       "at": "2026-10-18T04:41:19.932Z"
       }
      ]
     }
@@ -13933,34 +13935,34 @@
          "Customer confirmation"
         ],
         "team": "Respective department",
-        "raisedAt": "2026-11-09T22:29:35.213Z",
+        "raisedAt": "2026-11-09T22:28:42.472Z",
         "nextUpdate": null,
         "escalated": false,
         "resolution": "Signed tri-party agreement TPA-000139 shared by email and in the portal.",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-09T22:29:35.213Z",
+          "at": "2026-11-09T22:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our Respective department team.",
-          "at": "2026-11-09T23:14:35.213Z",
+          "at": "2026-11-09T23:13:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Signed tri-party agreement TPA-000139 shared by email and in the portal.",
-          "at": "2026-11-13T02:29:35.213Z",
+          "at": "2026-11-13T02:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Feedback: Very satisfied; resolved: Yes. Quick response, thank you.",
-          "at": "2026-11-14T07:29:35.213Z",
+          "at": "2026-11-14T07:28:42.472Z",
           "from": "You"
          }
         ],
         "feedback": {
-         "at": "2026-11-14T07:29:35.213Z",
+         "at": "2026-11-14T07:28:42.473Z",
          "label": "Very satisfied",
          "rating": 5,
          "comment": "Quick response, thank you.",
@@ -13976,7 +13978,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Construction planning & site readiness.",
-       "at": "2026-10-25T12:03:09.621Z"
+       "at": "2026-10-21T23:41:19.932Z"
       }
      ]
     }
@@ -14425,7 +14427,7 @@
       {
        "kind": "progress",
        "text": "Your project is at: Requirement gathering.",
-       "at": "2026-10-19T13:03:09.621Z"
+       "at": "2026-10-16T00:41:19.932Z"
       }
      ]
     }
@@ -15100,34 +15102,34 @@
          "Customer confirmation"
         ],
         "team": "PM / QA",
-        "raisedAt": "2026-11-03T16:29:35.213Z",
+        "raisedAt": "2026-11-03T16:28:42.472Z",
         "nextUpdate": null,
         "escalated": false,
         "resolution": "Appreciation shared with the project team.",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-03T16:29:35.213Z",
+          "at": "2026-11-03T16:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our PM / QA team.",
-          "at": "2026-11-03T17:14:35.213Z",
+          "at": "2026-11-03T17:13:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Appreciation shared with the project team.",
-          "at": "2026-11-09T23:29:35.213Z",
+          "at": "2026-11-09T23:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Feedback: Very satisfied; resolved: Yes. Very happy with the house.",
-          "at": "2026-11-12T10:29:35.213Z",
+          "at": "2026-11-12T10:28:42.472Z",
           "from": "You"
          }
         ],
         "feedback": {
-         "at": "2026-11-12T10:29:35.213Z",
+         "at": "2026-11-12T10:28:42.473Z",
          "label": "Very satisfied",
          "rating": 5,
          "comment": "Very happy with the house.",
@@ -15718,24 +15720,24 @@
          "Customer confirmation"
         ],
         "team": "MEP",
-        "raisedAt": "2026-11-14T12:29:35.213Z",
-        "nextUpdate": "2026-11-15T02:29:35.213Z",
+        "raisedAt": "2026-11-14T12:28:42.472Z",
+        "nextUpdate": "2026-11-15T02:28:42.472Z",
         "escalated": false,
         "resolution": "",
         "updates": [
          {
           "text": "We have received your request. Our team is reviewing it and will keep you updated.",
-          "at": "2026-11-14T12:29:35.213Z",
+          "at": "2026-11-14T12:28:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Your concern has been assigned to our MEP team.",
-          "at": "2026-11-14T13:14:35.213Z",
+          "at": "2026-11-14T13:13:42.472Z",
           "from": "KENNIX"
          },
          {
           "text": "Please confirm the locations of the four extra points on the first-floor plan we shared on WhatsApp.",
-          "at": "2026-11-14T14:44:35.213Z",
+          "at": "2026-11-14T14:43:42.472Z",
           "from": "KENNIX"
          }
         ],
@@ -15750,7 +15752,7 @@
       {
        "kind": "support",
        "text": "KEN-TKT-1046: Please confirm the locations of the four extra points on the first-floor plan we shared on WhatsApp.",
-       "at": "2026-11-14T14:44:35.213Z"
+       "at": "2026-11-14T14:43:42.472Z"
       },
       {
        "kind": "progress",
