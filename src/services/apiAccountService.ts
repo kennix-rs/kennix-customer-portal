@@ -57,6 +57,11 @@ export class ApiAccountService {
 
   async getAccount(): Promise<Account> { return call<Account>('GET', '/portal/account/') }
 
+  /** A link that opens one of the customer's files (designs, documents, photos) for five minutes. */
+  async fileLink(fileId: string): Promise<string> {
+    return (await call<{ url: string }>('GET', `/portal/account/files/${encodeURIComponent(fileId)}/link/`)).url
+  }
+
   async raiseRequest(journeyId: string, input: { category: string; subject: string; description: string; attachments: string[] }): Promise<SupportRequest> {
     return call<SupportRequest>('POST', `/portal/account/projects/${encodeURIComponent(journeyId)}/requests/`, input)
   }

@@ -126,6 +126,11 @@ export class LocalAccountService {
 
   // --- Support requests -----------------------------------------------------------------------
 
+  /** The preview keeps file names only; the live site opens them (CRM corrections, item 10). */
+  async fileLink(_fileId: string): Promise<string> {
+    throw new AccountError('The preview keeps file names only; files open on the live site')
+  }
+
   async raiseRequest(journeyId: string, input: { category: string; subject: string; description: string; attachments: string[] }): Promise<SupportRequest> {
     return this.change((account, state) => {
       const project = account.projects.find(p => p.journeyId === journeyId)
