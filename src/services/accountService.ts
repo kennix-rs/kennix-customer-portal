@@ -204,6 +204,11 @@ export class LocalAccountService {
           escalated: false, resolution: '', updates: [{ text: 'We have received your request. Our team is reviewing it and will keep you updated.', at, from: 'KENNIX' }],
           feedback: null, canConfirm: false, canGiveFeedback: false, attachments: [],
         })
+        // A design comes back only once the architect re-submits it (CRM corrections 2, item 14).
+        if (itemId.startsWith('arch-')) {
+          project.designs.pendingApprovals = project.designs.pendingApprovals.filter(i => i.id !== itemId)
+          for (const design of project.designs.items) if (design.status === 'Awaiting your approval') design.status = 'Changes requested: the architect is revising'
+        }
       }
     })
   }
