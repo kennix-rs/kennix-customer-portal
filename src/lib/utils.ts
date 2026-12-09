@@ -26,3 +26,18 @@ export function monthYear(value?: string | null) {
 
 /** ₹60,00,000: the full Indian figure, as the customer document shows amounts. */
 export const rupees = (amount: number) => `₹${Math.round(amount).toLocaleString('en-IN')}`
+
+/** ₹1.85 Cr, ₹25.8 L or ₹4,500, as the backend writes amounts in notices. */
+export function shortRupees(amount: number) {
+  const trim = (value: number) => String(Number(value.toFixed(2)))
+  if (amount >= 1_00_00_000) return `₹${trim(amount / 1_00_00_000)} Cr`
+  if (amount >= 1_00_000) return `₹${trim(amount / 1_00_000)} L`
+  return rupees(amount)
+}
+
+/** "5 Nov 2026", as the backend writes dates in notices. */
+export function shortDate(value: string) {
+  if (!value) return ''
+  const [year, month, day] = value.slice(0, 10).split('-').map(Number)
+  return `${day} ${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][month - 1]} ${year}`
+}

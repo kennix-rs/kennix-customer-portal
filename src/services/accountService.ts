@@ -5,7 +5,7 @@
  * backend's own demo (`export_support_demo`), so the API mode shows the same customers.
  */
 import demo from '../data/demo.json'
-import { now } from '../lib/utils'
+import { now, shortDate, shortRupees } from '../lib/utils'
 import type { Account, Challenge, Notice, Project, Session, SupportRequest } from '../types'
 import { ApiAccountService } from './apiAccountService'
 import { AccountError } from './errors'
@@ -204,6 +204,11 @@ export class LocalAccountService {
           escalated: false, resolution: '', updates: [{ text: 'We have received your request. Our team is reviewing it and will keep you updated.', at, from: 'KENNIX' }],
           feedback: null, canConfirm: false, canGiveFeedback: false, attachments: [],
         })
+        // A design comes back only once the architect re-submits it (CRM corrections 2, item 14).
+        if (itemId.startsWith('arch-')) {
+          project.designs.pendingApprovals = project.designs.pendingApprovals.filter(i => i.id !== itemId)
+          for (const design of project.designs.items) if (design.status === 'Awaiting your approval') design.status = 'Changes requested: the architect is revising'
+        }
       }
     })
   }
@@ -216,8 +221,11 @@ export function notices(project: Project): Notice[] {
     const last = [...ticket.updates].reverse().find(u => u.from === 'KENNIX')
     if (last && ticket.status !== 'Closed') items.push({ kind: 'support', text: `${ticket.number}: ${last.text}`, at: last.at })
   }
-  const due = project.payments.nextMilestone
-  if (due?.status === 'Due') items.push({ kind: 'payment', text: `Payment due: ${due.name}`, at: '' })
+  // Payment reminders stay until Finance confirms the payment (from five days before it is due).
+  for (const row of project.payments.schedule) {
+    if (!row.reminder) continue
+    items.push({ kind: 'payment', text: `Payment ${row.status === 'Overdue' ? 'was due on' : 'due by'} ${shortDate(row.dueOn)}: ${row.name}, ${shortRupees(row.balance)}`, at: '' })
+  }
   if (project.latestUpdate) items.push({ kind: 'progress', text: project.latestUpdate.text, at: project.latestUpdate.date })
   return items
 }

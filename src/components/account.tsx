@@ -3,7 +3,7 @@ import { Badge } from './ui'
 const TONE: Record<string, string> = {
   Completed: 'green', Verified: 'green', Approved: 'green', Available: 'green', Paid: 'green', 'Technical design completed': 'green', Closed: 'slate', Resolved: 'green',
   'In progress': 'teal', 'Under Inspection': 'amber', Due: 'amber', 'Awaiting your approval': 'amber', 'Please confirm the resolution': 'amber', 'Waiting for your reply': 'amber',
-  'Rectification in Progress': 'red', Reopened: 'orange', Upcoming: 'slate', 'Not yet available': 'slate', 'In design': 'blue', Received: 'blue', 'Assigned to our team': 'violet',
+  'Rectification in Progress': 'red', Overdue: 'red', Reopened: 'orange', 'Changes requested: the architect is revising': 'orange', Upcoming: 'slate', 'Not yet available': 'slate', 'In design': 'blue', Received: 'blue', 'Assigned to our team': 'violet',
 }
 export function Status({ value }: { value: string }) { return <Badge tone={TONE[value] ?? 'blue'}>{value}</Badge> }
 

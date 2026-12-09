@@ -7,7 +7,19 @@
 /** A file the customer can see; one with an id opens through a five-minute link (CRM corrections, item 10). */
 export interface FileRef { name: string; id: string }
 export interface StageRow { name: string; status: string; percent: number; expectedCompletion: string; photos: FileRef[]; update: { text: string; date: string } | null; quality: string }
-export interface MilestoneRow { name: string; percent: number; amount: number; status: 'Paid' | 'Due' | 'Upcoming'; paidAt: string }
+/** One payment in the schedule (CRM corrections 2: Finance raises it, sets its due date and reminds the customer). */
+export interface MilestoneRow {
+  key: string; name: string; percent: number; amount: number
+  /** What is still to pay on it. */
+  balance: number
+  status: 'Paid' | 'Due' | 'Overdue' | 'Upcoming'; paidAt: string
+  /** When Finance expects a raised payment, and the planned date of an upcoming milestone. */
+  dueOn: string; tentativeOn: string
+  /** What raises the payment (a cleared stage, the agreement, the acceptance). */
+  trigger: string
+  /** From five days before the due date until Finance confirms it, the customer is reminded. */
+  reminder: boolean
+}
 export interface PendingApproval { id: string; title: string; description: string; since: string; files?: FileRef[] }
 export interface Contact { role: string; name: string; email: string; phone: string }
 
