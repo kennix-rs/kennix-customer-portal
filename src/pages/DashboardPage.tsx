@@ -25,7 +25,7 @@ export function DashboardPage() {
       <div className="tile"><dt>Total amount paid</dt><dd>{rupees(money.paid)}</dd></div>
       <div className="tile"><dt>Quality status</dt><dd className={`text-base ${quality === 'Rectification in Progress' ? 'text-red-700' : 'text-[#2f8a5f]'}`}>{quality}</dd></div>
       <div className="tile"><dt>Expected handover</dt><dd className="text-base">{project.expectedCompletion ? monthYear(project.expectedCompletion) : 'After the construction schedule'}</dd></div>
-      <div className="tile sm:col-span-2 xl:col-span-3"><dt>Next payment milestone</dt><dd className="text-base">{next ? `${next.name}: ${rupees(next.amount)} – ${next.status}` : 'All payments complete'}</dd></div>
+      <div className="tile sm:col-span-2 xl:col-span-3"><dt>Next payment milestone</dt><dd className="text-base">{next ? `${next.name}: ${rupees(next.balance)} – ${next.status}` : 'All payments complete'}</dd>{next && (next.dueOn || next.tentativeOn) && <p className="mt-1 text-xs text-slate-500">{next.dueOn ? `${next.status === 'Overdue' ? 'Was due on' : 'Due by'} ${formatDate(next.dueOn)}` : `Tentatively ${formatDate(next.tentativeOn)}`}</p>}</div>
     </dl>
     <section className="tile mt-3"><h4 className="text-sm font-bold text-slate-900">Latest Project Update</h4><p className="mt-1 text-sm text-slate-700">{project.latestUpdate?.text ?? 'We will post your first update soon.'}</p>{project.latestUpdate && <p className="mt-1 text-xs text-slate-500">Last updated: {formatDate(project.latestUpdate.date)}</p>}</section>
     <div className="mt-3 grid gap-3 md:grid-cols-2">

@@ -55,6 +55,19 @@ describe('the account', () => {
     expect(ticket).toMatchObject({ status: 'Reopened', feedback: { label: 'Dissatisfied', resolved: false } })
   })
 
+  it('reminds the customer of a payment from five days before it is due until Finance confirms it', async () => {
+    // Ritika Jain (409): the waterproofing milestone was raised when the stage was cleared; due 17 Nov.
+    await signIn('ritika.jain@example.com')
+    const [project] = (await service.getAccount()).projects
+    const due = project.payments.schedule.find(row => row.key === 'waterproofing')!
+    expect(due).toMatchObject({ status: 'Due', dueOn: '2026-11-17', reminder: true, balance: 10_80_000 })
+    expect(project.payments.nextMilestone?.key).toBe('waterproofing')
+    expect(notices(project)).toContainEqual({ kind: 'payment', text: 'Payment due by 17 Nov 2026: Waterproofing milestone (5%), ₹10.8 L', at: '' })
+    // Upcoming milestones carry a planned date for the customer.
+    expect(project.payments.schedule.find(row => row.key === 'plastering')).toMatchObject({ status: 'Upcoming', reminder: false })
+    expect(project.payments.schedule.find(row => row.key === 'plastering')!.tentativeOn).toMatch(/^2026-|^2027-/)
+  })
+
   it('approves a change request, or asks for changes as a new request', async () => {
     await signIn('gaurav.khanna@example.com')
     let [project] = (await service.getAccount()).projects
