@@ -34,8 +34,6 @@ const FILED: Record<string, string> = {
 // Next update by the request's priority (the CSM's resolution SLA, in working days).
 const DAYS: Record<string, number> = { 'Quality Concern': 2, Complaint: 2, 'Design Modification': 3, 'Payment Query': 3, 'Warranty & Service Request': 3 }
 
-export const DEMO_EMAILS = ['kiran.bhatt@example.com', 'gurleen.kaur@example.com', 'gaurav.khanna@example.com', 'neelam.arya@example.com', 'anil.saxena@example.com', 'sunita.rana@example.com']
-
 function initial(): Stored {
   const accounts = structuredClone(demo.accounts) as unknown as (Account & { email: string })[]
   const numbers = accounts.flatMap(a => a.projects.flatMap(p => p.support.tickets.map(t => Number(t.number.split('-').at(-1)))))

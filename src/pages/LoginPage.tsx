@@ -1,13 +1,11 @@
 import { ArrowRight } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
 import { Navigate, useNavigate } from 'react-router-dom'
-import { LoginLayout, PreviewAccounts } from '../components/LoginLayout'
+import { LoginLayout } from '../components/LoginLayout'
 import { Button, Field } from '../components/ui'
 import { useAccount } from '../contexts/AccountContext'
-import { accountService, DATA_MODE, DEMO_EMAILS } from '../services/accountService'
+import { accountService, DATA_MODE } from '../services/accountService'
 import type { Challenge } from '../types'
-
-const nameFrom = (address: string) => address.split('@')[0].split('.').map(word => word[0].toUpperCase() + word.slice(1)).join(' ')
 
 /** Sign in with a 6-digit code emailed to the address KENNIX has on file (no password). */
 export function LoginPage() {
@@ -46,6 +44,5 @@ export function LoginPage() {
       <Button className="login-submit" disabled={busy}>{busy ? 'Signing in…' : <>Sign in <ArrowRight size={16}/></>}</Button>
       <div className="flex justify-between gap-3"><button type="button" className="login-link" onClick={() => { setChallenge(null); setCode(''); setError('') }}>Use another email</button><button type="button" className="login-link" onClick={() => void ask()}>Send a new code</button></div>
     </form>}
-    {!challenge && <PreviewAccounts label="Demo customers" accounts={DEMO_EMAILS.map(address => ({ key: address, name: nameFrom(address), detail: address, choose: () => { setEmail(address); setError('') } }))}/>}
   </LoginLayout>
 }
