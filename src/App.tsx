@@ -36,8 +36,7 @@ function Layout({ children }: { children: ReactNode }) {
   const out = () => { signOut(); navigate('/login') }
   return <div className="min-h-screen">
     <header className="account-header">
-      <span className="brand-mark"><img src="/kennix-mark.png" alt=""/></span>
-      <div><h1>KENNIX</h1><p>Connecting People, Creating Places Together.</p></div>
+      <div className="account-brand"><h1><img src="/kennix-wordmark.png" alt="KENNIX" className="account-wordmark"/></h1><p>Connecting People, Creating Places Together.</p></div>
       <div className="ml-auto flex items-center gap-1">
         <DropdownMenu.Root>
           <DropdownMenu.Trigger className="relative grid h-9 w-9 place-items-center rounded-lg text-white hover:bg-white/10" aria-label={`Notifications (${notices.length})`}><Bell size={19}/>{notices.length > 0 && <span className="notification-dot" style={{ borderColor: '#173d2f' }}/>}</DropdownMenu.Trigger>

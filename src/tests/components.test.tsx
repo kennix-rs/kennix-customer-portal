@@ -15,7 +15,8 @@ describe('customer account', () => {
   it('signs in with the emailed code and shows the dashboard with the eight menu options', async () => {
     const user = userEvent.setup()
     renderAt('/login')
-    await user.click(screen.getByRole('button', { name: /^Kiran Bhatt/ }))
+    expect(screen.queryByText(/Demo customers|Kiran Bhatt/)).not.toBeInTheDocument()
+    await user.type(screen.getByLabelText(/Email address/), 'kiran.bhatt@example.com')
     await user.click(screen.getByRole('button', { name: /Email me a code/ }))
     const code = (await screen.findByText(/^\d{6}$/)).textContent!
     await user.type(screen.getByLabelText(/6-digit code/), code)

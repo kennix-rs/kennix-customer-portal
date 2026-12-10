@@ -9,7 +9,7 @@ It runs in one of two modes:
 
 ## Preview sign-in
 
-Enter one of the demo emails shown on the sign-in page (for example `kiran.bhatt@example.com` or `gurleen.kaur@example.com`); the 6-digit code appears on screen. The code expires after 10 minutes, a new one can be sent after 30 seconds, and 5 wrong tries void it.
+Type one of the demo customers' emails (the sign-in page doesn't list them; for example `kiran.bhatt@example.com` or `gurleen.kaur@example.com`); the 6-digit code appears on screen. The code expires after 10 minutes, a new one can be sent after 30 seconds, and 5 wrong tries void it.
 
 ## What a customer sees
 
